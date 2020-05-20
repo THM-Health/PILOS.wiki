@@ -18,3 +18,5 @@
 * SOLL Berechtigung für Download der Vorlesungsunterlagen
 * SOLL Auswahl der Vorlesungsunterlagen, die vor öffnen des Raumes in das BBB Meeting geladen werden sollen
 * MUSS Zwei-Faktor-Authentisierung/Brute-Force-Protection
+* SOLL Zeitpunkte (Uhrzeit und Wochentag) für Meetings
+* KANN Anzeige der vorraussichtlichen Auslastung für die BBB-Server (berechnet durch Teilnehmer und Räume zur gleichen Uhrzeit)
