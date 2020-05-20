@@ -20,3 +20,5 @@
 * MUSS Zwei-Faktor-Authentisierung/Brute-Force-Protection
 * SOLL Zeitpunkte (Uhrzeit und Wochentag) für Meetings
 * KANN Anzeige der vorraussichtlichen Auslastung für die BBB-Server (berechnet durch Teilnehmer und Räume zur gleichen Uhrzeit)
+* KANN Kalender als Übersicht, wann Veranstaltungen in den Räumen stattfinden
+* MUSS Rollen-Rechte-Konzept
