@@ -17,3 +17,4 @@
 * SOLL Upload von Vorlesungsunterlagen (PDF, PPT, etc.)
 * SOLL Berechtigung für Download der Vorlesungsunterlagen
 * SOLL Auswahl der Vorlesungsunterlagen, die vor öffnen des Raumes in das BBB Meeting geladen werden sollen
+* MUSS Zwei-Faktor-Authentisierung/Brute-Force-Protection
