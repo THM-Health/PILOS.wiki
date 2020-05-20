@@ -7,7 +7,7 @@
 * SOLL Personalisierte Gast-Einladungslinks mit opt. festgelegtem Namen und Ablaufdatum für jeden Raum erstellbar, änderbar und löschbar, ignoriert die Sicherheitsstufe
 * SOLL Liste alle Räume mit Suchfunktion
 * SOLL Raum dauerhaft beitreten opt. mit Zugangscode
-* SOLL Dauerhafte Teilnehmer eines Raumes entfernen & Status ändern (Teilnehmer, Moderator)
+* SOLL Dauerhafte Teilnehmer eines Raumes hinzufügen (vgl. Raum teilen) entfernen & Status ändern (Teilnehmer, Moderator)
 * MUSS Raum über Button öffnen -> Meeting starten
 * MUSS Raum über Button beitreten -> Meeting beitreten, wenn noch nicht offen warten oder öffnen (je nach Berechtigungseinstellung)
 * MUSS Callback BBB API, wenn Raum beendet wurde
