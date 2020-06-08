@@ -1,6 +1,6 @@
 # Muss-Kriterien
 - [ ] BBB Server erstellen, bearbeiten, löschen, deaktivieren, aktivieren
-- [ ] Nutzeranmeldung LDAP
+- [x] Nutzeranmeldung LDAP
 - [ ] Nutzeranmeldung Email nach Einladung via Email. _Token nutzen, keine Email in DB speichern, da sonst DSGVO Problem. Die Speicherung der Email und des Namens nur vom Nutzer ausgehend. Auch der Versand ist evtl. schwierig, so aber auf der sichereren Seite_
 - [ ] Raum erstellen, bearbeiten, löschen
 - [ ] Raum Einstellungen Name, Begrüßungsnachricht, Max. Teilnehmer, Dauer, Zugangscode, Sicherheitstufe (Öffentlich, Intern, Geschlossen), Berechtigungen (vgl. Greenlight), Einschränkungen für BBB (Kamera, Mirko, etc.)
