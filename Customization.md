@@ -22,3 +22,5 @@ i18n.mergeLocaleMessage('en', {
   }
 })
 ```
+
+It is also possible to adjust the available locales that can be selected by the user by setting the environment variable `MIX_AVAILABLE_LOCALES` in your `.env` file. By default all locales for which a localization file exists can be selected.
