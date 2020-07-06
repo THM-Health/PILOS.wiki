@@ -22,4 +22,4 @@ List of important and useful libraries, dependencies and references that used in
 2. [joisarjignesh/bigbluebutton](https://github.com/joisarjignesh/bigbluebutton) - Package that provides easily communicate between BigBlueButton server and laravel framework
 
 # Others
-1.[API Mate](https://mconf.github.io/api-mate/) -For Bigbluebutton Api testing. Compact list of BigBlueButton API.
+1. [API Mate](https://mconf.github.io/api-mate/) -For Bigbluebutton Api testing. Compact list of BigBlueButton API.
