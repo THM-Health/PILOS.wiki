@@ -1,4 +1,4 @@
-List of used libraries or dependencies in the project:
+List of important libraries or dependencies that used in the project:
 
 # Core
 1. [BigBlueButton](https://bigbluebutton.org/) - BigBlueButton is an open source web conferencing system.
@@ -14,7 +14,8 @@ List of used libraries or dependencies in the project:
 1. [Vuex](https://vuex.vuejs.org/) - Vuex is a state management pattern + library for Vue.js applications.
 2. [Vue Router](https://router.vuejs.org/) - Vue Router is the official router for Vue.js. It deeply integrates with Vue.js core to make building Single Page Applications with Vue.js a breeze. Features include
 3. [Vue Bootstrap](https://bootstrap-vue.org/) - With BootstrapVue you can build responsive, mobile-first, and ARIA accessible projects on the web using Vue.js and the world's most popular front-end CSS library — Bootstrap v4.
-4. [Smartweb Vue FlashMessage](https://github.com/smwbtech/vue-flash-message) - The component to display single flash message or multiple flash messages to user. It has styles presets, but can be easily customized by passing style object as argument.
+4. [Vue I18n](https://kazupon.github.io/vue-i18n/) - Vue I18n is internationalization plugin for Vue.js
+5. [Smartweb Vue FlashMessage](https://github.com/smwbtech/vue-flash-message) - The component to display single flash message or multiple flash messages to user. It has styles presets, but can be easily customized by passing style object as argument.
 
 # PHP - Composers
 1. [LdapRecord](https://github.com/DirectoryTree/LdapRecord) - is a PHP package that provides you with a full ActiveRecord implementation for working with your LDAP server. Each LDAP object type has a corresponding "Model" which is used to interact with that type. An LDAP object type is determined by its object classes.
