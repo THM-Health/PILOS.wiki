@@ -1,4 +1,4 @@
-List of important libraries or dependencies that used in the project:
+List of important libraries, dependencies and references that used in the project:
 
 # Core
 1. [BigBlueButton](https://bigbluebutton.org/) - BigBlueButton is an open source web conferencing system.
