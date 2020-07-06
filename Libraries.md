@@ -20,6 +20,7 @@ List of important and useful libraries, dependencies and references that used in
 # PHP - Composers
 1. [LdapRecord](https://github.com/DirectoryTree/LdapRecord) - is a PHP package that provides you with a full ActiveRecord implementation for working with your LDAP server. Each LDAP object type has a corresponding "Model" which is used to interact with that type. An LDAP object type is determined by its object classes.
 2. [joisarjignesh/bigbluebutton](https://github.com/joisarjignesh/bigbluebutton) - Package that provides easily communicate between BigBlueButton server and laravel framework
+3. [bigbluebutton-api-php](https://github.com/littleredbutton/bigbluebutton-api-php)
 
 # Others
 1. [API Mate](https://mconf.github.io/api-mate/) - Public BigBlueButton Server/API for testing. Compact list of BigBlueButton API.
