@@ -9,6 +9,7 @@
 - [ ] Callback BBB API, wenn Raum beendet wurde
 - [ ] Zwei-Faktor-Authentisierung/Brute-Force-Protection
 - [ ] Rollen-Rechte-Konzept
+- [ ] Benutzerverwaltung
 
 # Soll-Kriterien
 - [ ] Personalisierte Gast-Einladungslinks mit opt. festgelegtem Namen und Ablaufdatum für jeden Raum erstellbar, änderbar und löschbar, ignoriert die Sicherheitsstufe
