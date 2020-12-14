@@ -2,14 +2,14 @@
 - [ ] BBB Server erstellen, bearbeiten, löschen, deaktivieren, aktivieren
 - [x] Nutzeranmeldung LDAP
 - [ ] Nutzeranmeldung Email nach Einladung via Email. _Token nutzen, keine Email in DB speichern, da sonst DSGVO Problem. Die Speicherung der Email und des Namens nur vom Nutzer ausgehend. Auch der Versand ist evtl. schwierig, so aber auf der sichereren Seite_
-- [ ] Raum erstellen, bearbeiten, löschen
-- [ ] Raum Einstellungen Name, Begrüßungsnachricht, Max. Teilnehmer, Dauer, Zugangscode, Sicherheitstufe (Öffentlich, Intern, Geschlossen), Berechtigungen (vgl. Greenlight), Einschränkungen für BBB (Kamera, Mirko, etc.)
-- [ ] Raum über Button öffnen -> Meeting starten
-- [ ] Raum über Button beitreten -> Meeting beitreten, wenn noch nicht offen warten oder öffnen (je nach Berechtigungseinstellung)
-- [ ] Callback BBB API, wenn Raum beendet wurde
+- [x] Raum erstellen, bearbeiten, löschen
+- [x] Raum Einstellungen Name, Begrüßungsnachricht, Max. Teilnehmer, Dauer, Zugangscode, Sicherheitstufe (Öffentlich, Intern, Geschlossen), Berechtigungen (vgl. Greenlight), Einschränkungen für BBB (Kamera, Mirko, etc.)
+- [x] Raum über Button öffnen -> Meeting starten
+- [x] Raum über Button beitreten -> Meeting beitreten, wenn noch nicht offen warten oder öffnen (je nach Berechtigungseinstellung)
+- [x] Callback BBB API, wenn Raum beendet wurde
 - [ ] Zwei-Faktor-Authentisierung/Brute-Force-Protection
-- [ ] Rollen-Rechte-Konzept
-- [ ] Benutzerverwaltung
+- [x] Rollen-Rechte-Konzept
+- [x] Benutzerverwaltung
 
 # Soll-Kriterien
 - [ ] Personalisierte Gast-Einladungslinks mit opt. festgelegtem Namen und Ablaufdatum für jeden Raum erstellbar, änderbar und löschbar, ignoriert die Sicherheitsstufe
