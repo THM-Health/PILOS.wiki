@@ -15,11 +15,11 @@
 - [ ] Personalisierte Gast-Einladungslinks mit opt. festgelegtem Namen und Ablaufdatum für jeden Raum erstellbar, änderbar und löschbar, ignoriert die Sicherheitsstufe
 - [ ] Liste alle Räume mit Suchfunktion
 - [ ] Raum dauerhaft beitreten opt. mit Zugangscode, wenn Berechtigung das erlaubt
-- [ ] Dauerhafte Teilnehmer eines Raumes hinzufügen (vgl. Raum teilen) entfernen & Status ändern (Teilnehmer, Moderator)
+- [x] Dauerhafte Teilnehmer eines Raumes hinzufügen (vgl. Raum teilen) entfernen & Status ändern (Teilnehmer, Moderator)
 - [ ] Statistische Auswertung der Meetings
-- [ ] Upload von Vorlesungsunterlagen (PDF, PPT, etc.)
-- [ ] Berechtigung für Download der Vorlesungsunterlagen
-- [ ] Auswahl der Vorlesungsunterlagen, die vor öffnen des Raumes in das BBB Meeting geladen werden sollen
+- [x] Upload von Vorlesungsunterlagen (PDF, PPT, etc.)
+- [x] Berechtigung für Download der Vorlesungsunterlagen
+- [x] Auswahl der Vorlesungsunterlagen, die vor öffnen des Raumes in das BBB Meeting geladen werden sollen
 - [ ] Zeitpunkte (Uhrzeit und Wochentag) für Meetings
 
 # Kann-Kriterien
