@@ -1,5 +1,5 @@
 # Muss-Kriterien
-- [ ] BBB Server erstellen, bearbeiten, löschen, deaktivieren, aktivieren
+- [x] BBB Server erstellen, bearbeiten, löschen, deaktivieren, aktivieren
 - [x] Nutzeranmeldung LDAP
 - [ ] Nutzeranmeldung Email nach Einladung via Email. _Token nutzen, keine Email in DB speichern, da sonst DSGVO Problem. Die Speicherung der Email und des Namens nur vom Nutzer ausgehend. Auch der Versand ist evtl. schwierig, so aber auf der sichereren Seite_
 - [x] Raum erstellen, bearbeiten, löschen
