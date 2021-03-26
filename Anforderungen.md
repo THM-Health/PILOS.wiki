@@ -13,7 +13,7 @@
 
 # Soll-Kriterien
 - [ ] Personalisierte Gast-Einladungslinks mit opt. festgelegtem Namen und Ablaufdatum für jeden Raum erstellbar, änderbar und löschbar, ignoriert die Sicherheitsstufe
-- [ ] Liste alle Räume mit Suchfunktion
+- [x] Liste alle Räume mit Suchfunktion
 - [ ] Raum dauerhaft beitreten opt. mit Zugangscode, wenn Berechtigung das erlaubt
 - [x] Dauerhafte Teilnehmer eines Raumes hinzufügen (vgl. Raum teilen) entfernen & Status ändern (Teilnehmer, Moderator)
 - [ ] Statistische Auswertung der Meetings
