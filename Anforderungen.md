@@ -1,14 +1,13 @@
 # Muss-Kriterien
 - [x] BBB Server erstellen, bearbeiten, löschen, deaktivieren, aktivieren
 - [x] Nutzeranmeldung LDAP
-- [ ] Nutzeranmeldung Email nach Einladung via Email. _Token nutzen, keine Email in DB speichern, da sonst DSGVO Problem. Die Speicherung der Email und des Namens nur vom Nutzer ausgehend. Auch der Versand ist evtl. schwierig, so aber auf der sichereren Seite_
+- [x] Nutzeranmeldung Email nach Einladung via Email.
 - [x] Raum erstellen, bearbeiten, löschen
 - [x] Raum Einstellungen Name, Begrüßungsnachricht, Max. Teilnehmer, Dauer, Zugangscode, Sicherheitstufe (Öffentlich, Intern, Geschlossen), Berechtigungen (vgl. Greenlight), Einschränkungen für BBB (Kamera, Mirko, etc.)
 - [x] Raum über Button öffnen -> Meeting starten
 - [x] Raum über Button beitreten -> Meeting beitreten, wenn noch nicht offen warten oder öffnen (je nach Berechtigungseinstellung)
 - [x] Callback BBB API, wenn Raum beendet wurde
-- [ ] Zwei-Faktor-Authentisierung
-- [ ] Brute-Force-Protection
+- [x] Brute-Force-Protection
 - [x] Rollen-Rechte-Konzept
 - [x] Benutzerverwaltung
 
@@ -21,11 +20,12 @@
 - [x] Upload von Vorlesungsunterlagen (PDF, PPT, etc.)
 - [x] Berechtigung für Download der Vorlesungsunterlagen
 - [x] Auswahl der Vorlesungsunterlagen, die vor öffnen des Raumes in das BBB Meeting geladen werden sollen
-- [ ] Zeitpunkte (Uhrzeit und Wochentag) für Meetings
 
 # Kann-Kriterien
+- [ ] Zwei-Faktor-Authentisierung
 - [ ] BBB Server neustarten, config. ändern
 - [x] Upload Profilfoto
 - [ ] Feedback nach jedem Meeting für Dozent und Technik
 - [ ] Anzeige der vorraussichtlichen Auslastung für die BBB-Server (berechnet durch Teilnehmer und Räume zur gleichen Uhrzeit)
+- [ ] Zeitpunkte (Uhrzeit und Wochentag) für Meetings
 - [ ] Kalender als Übersicht, wann Veranstaltungen in den Räumen stattfinden
