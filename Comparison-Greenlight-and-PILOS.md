@@ -13,7 +13,7 @@ Self-registration by users | ✅ |
 Creation of user accounts by administrator with password | |✅
 Creation of user accounts by administrator without password with invitation email | |✅
 Other authentication | ✅Twitter, Google, Office365, OpenID Connect | Currently not, but technically possible
-Auto role mapping| ✅ AD, LDAP| ✅ AD, LDAP, Shibboleth)
+Auto role mapping| ✅ AD, LDAP| ✅ AD, LDAP, Shibboleth
 Distinction between auto added roles and manually added roles | ❌ | ✅
 Brute force protection | ✅ Google ReCaptcha | ✅ Rate Limiting (No Google ReCaptcha for privacy reasons)
 Reset password by yourself | ✅| ✅Configurable
