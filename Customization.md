@@ -48,6 +48,16 @@ MIX_HISTORY_ROOM_TYPE_COLORS='["#16a085", "#27ae60", "#2980b9", "#8e44ad", "#f39
 MIX_HISTORY_ROOM_TYPE_COLORS='["#ffffff", "#000000"]'
 ```
 
+## Welcome page and footer
+To override the welcome page, feature component and footer you need to copy the file from resources/js/ to resources/custom/js/.
+### Example custom welcome page
+1. Copy the file from resources/js/**views/Home.vue** to resources/custom/js/**views/Home.vue**
+2. Change the file content
+3. Recompile the frontend with: `npm run ENVIRONMENT (e.g. dev or prod)`
+
+**Note**: The highlighted path and filename needs to stay the same.
+
+
 ***
 
 # v1
