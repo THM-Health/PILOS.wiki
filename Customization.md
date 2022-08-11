@@ -9,6 +9,12 @@ The folders for the customization files are ignored by git and doesn't gets over
 # Images
 To customize the images of the applications (e.g. logo) put the custom image with same name as the original image under the path `resources/custom/images`.
 
+# Custom theme (added in v2)
+1. Copy the content of `resources/sass/theme/default` to `resources/sass/theme/custom`
+2. Adjust values in _variables.scss.
+3. Change the `MIX_THEME` option in the .env file to 'custom'.
+4. Recompile the frontend with: `npm run ENVIRONMENT (e.g. dev or prod)`
+
 # Locales
 To customize the locales put a JavaScript file in the following folder `resources/custom/js` which makes the wanted adjustments, for example:
 ```javascript
