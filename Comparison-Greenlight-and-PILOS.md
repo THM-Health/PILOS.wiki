@@ -1,4 +1,4 @@
-Function / Property | Greenlight (v2.11.1) | PILOS (v1.7.1)
+Function / Property | Greenlight (v2.11.1) | PILOS (v2.x) `in development`
 -- | -- | --
 **General**
 License | LGPL-3.0 | LGPL-2.1
@@ -7,7 +7,7 @@ User documentation | ✅ English | ✅ German
 Objective | Simple administration interface for the broadest possible international user spectrum, primarily education sector | Intuitive and flexible all in one administration and server management interface for various video conferences types, primarily education
 **Authentication**
 Authentication AD/LDAP | ✅ | ✅
-Authentication Shibboleth | ❌ | ✅ Implemented, tests pending
+Authentication Shibboleth | ❌ | ✅ Implemented, tests pending ([#139](https://github.com/THM-Health/PILOS/pull/139))
 Authentication manual user accounts | ✅ | ✅
 Self-registration by users | ✅ | ❌
 Creation of user accounts by administrator with password | ❌ |✅
@@ -39,9 +39,9 @@ Link to help page | ➖ Adjustable via .env, only in logged in state via dropdow
 Logo | ✅ URL only | ✅ URL or file upload
 Favicon | ❌ | ✅ URL or file upload
 Maintenance banner | ✅ Simple text message | ✅ UI for design incl. colors, icons and links
-Imprint | ✅ URL | ➖ Hardcoded localized THM URL
-Privacy Policy | ✅ URL | ➖ Hardcoded localized THM URL
-Color matching | ✅ Limited | ➖ Hardcoded colors
+Imprint | ✅ URL | ➖ Hardcoded localized THM URL, customizable via language or component override (https://github.com/THM-Health/PILOS/wiki/Customization)
+Privacy Policy | ✅ URL | ➖ Hardcoded localized THM URL, customizable via language or component override  (https://github.com/THM-Health/PILOS/wiki/Customization)
+Color matching | ✅ Limited | ✅ Default and custom sass themes (https://github.com/THM-Health/PILOS/wiki/Customization#custom-theme)
 Server-wide limitation of rooms | ✅ | ✅ Overridable by roles
 Automatic deletion of inactive rooms | ❌ | ✅ Customizable
 Logo in BBB room | ❌ | ✅ URL or file upload
@@ -58,7 +58,7 @@ View attendance | ❌ | ✅ History for room owners as a table and as an Excel f
 Recording possible | ✅ | ❌ Not implemented yet for data protection reasons
 Disable recording for rooms of users with specific roles | ✅ | ❌
 Visibility of recording | ✅ Public or non-listed :warning: No restriction to participants of the room or obligation to authenticate; anyone with the link can access the recording | ❌
-Server / Load balancing
+**Server / Load balancing**
 Support of multiple servers | ❌ Only one server can be stored in the .env This can however also be a load balancer like Scalelite | ✅
 Load balancing | ✅ With Scalelite | ✅ Integrated; connection to one or more Scalelites also possible
 Consider different server strengths with load balancing | ❌ | ✅
