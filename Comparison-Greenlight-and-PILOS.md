@@ -3,7 +3,7 @@ Function / Property | Greenlight (v2.11.1) | PILOS (v2.x) `in development`
 **General**
 License | LGPL-3.0 | LGPL-2.1
 Technology stack | Ruby (Ruby on Rails) | API:   PHP (Laravel) Frontend SPA: Vue.js
-User documentation | ✅ English | ✅ German
+User documentation | ✅ English | ✅ German ([Documentation](https://thm-health.github.io/PILOS-Docs/),[Source](https://github.com/THM-Health/PILOS-Docs))
 Objective | Simple administration interface for the broadest possible international user spectrum, primarily education sector | Intuitive and flexible all in one administration and server management interface for various video conferences types, primarily education
 **Authentication**
 Authentication AD/LDAP | ✅ | ✅
