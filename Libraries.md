@@ -2,9 +2,8 @@ List of important and useful libraries, dependencies and references that used in
 
 # Core
 1. [BigBlueButton](https://bigbluebutton.org/) - BigBlueButton is an open source web conferencing system.
-2. [Greenlight](https://github.com/bigbluebutton/greenlight) - Greenlight is a simple front-end interface for your BigBlueButton server.
-3. [Laravel](https://laravel.com/) - Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation — freeing you to create without sweating the small things.Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation — freeing you to create without sweating the small things.
-4. [Vue](https://vuejs.org/) -  a progressive Javascript framework for building user interfaces
+2. [Laravel](https://laravel.com/) - Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation — freeing you to create without sweating the small things.Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation — freeing you to create without sweating the small things.
+3. [Vue](https://vuejs.org/) -  a progressive Javascript framework for building user interfaces
 
 # Laravel (Official Packages)
 1. [Sail](https://laravel.com/docs/9.x/sail) - Laravel sail is an official, pre-packaged wrapper for docker-compose and a ready to use container. We build our own container (inspired by sail) and made it compatible with the sail cli tool
