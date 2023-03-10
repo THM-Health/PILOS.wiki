@@ -10,7 +10,7 @@ npm run ENVIRONMENT (e.g. dev or prod)
 The folders for the customization files are ignored by git and doesn't gets overwritten by pulling a new release.
 
 ## Images
-To customize the images of the applications (e.g. logo) put the custom image with same name as the original image under the path `resources/custom/images`.
+To customize the images of the applications (logo and favicon) put the custom images under the path `public/images/custom`.
 
 ## Locales
 To customize the locales put a json file in the folder `resources/custom/lang` which makes the wanted adjustments, for example:
