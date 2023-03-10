@@ -13,17 +13,12 @@ The folders for the customization files are ignored by git and doesn't gets over
 To customize the images of the applications (e.g. logo) put the custom image with same name as the original image under the path `resources/custom/images`.
 
 ## Locales
-To customize the locales put a JavaScript file in the following folder `resources/custom/js/lang` which makes the wanted adjustments, for example:
-```javascript
-import i18n from '../../../js/i18n'
-
-i18n.mergeLocaleMessage('en', {
-  auth: {
-    ldap: {
-      usernameHelp: 'Test',
-    }
-  }
-})
+To customize the locales put a json file in the folder `resources/custom/lang` which makes the wanted adjustments, for example:
+`de.json`
+```json
+{
+  "auth.ldap.username_help": "Test"
+}
 ```
 
 It is also possible to adjust the available locales that can be selected by the user by setting the environment variable `MIX_AVAILABLE_LOCALES` in your `.env` file. By default all locales for which a localization file exists can be selected.
