@@ -12,6 +12,7 @@ The folders for the customization files are ignored by git and doesn't gets over
 ## Images
 To customize the images of the applications (logo and favicon) put the custom images under the path `public/images/custom`.
 Next adjust your .env file to the the new path, e.g. `DEFAULT_LOGO=/images/custom/logo.svg`.
+
 Note: If you have already startet the application (no fresh database), the logo and favicon path must be changed in the admin UI.
 
 ## Locales
