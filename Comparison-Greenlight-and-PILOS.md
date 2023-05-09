@@ -1,4 +1,4 @@
-Function / Property | Greenlight (v2.11.1) | PILOS (v2.x) `in development`
+Function / Property | Greenlight (v2.11.1) | PILOS (v2.x)
 -- | -- | --
 **General**
 License | LGPL-3.0 | LGPL-2.1
@@ -7,16 +7,16 @@ User documentation | ✅ English | ✅ German ([Documentation](https://thm-healt
 Objective | Simple administration interface for the broadest possible international user spectrum, primarily education sector | Intuitive and flexible all in one administration and server management interface for various video conferences types, primarily education
 **Authentication**
 Authentication AD/LDAP | ✅ | ✅
-Authentication Shibboleth | ❌ | ✅ Implemented, tests pending ([#139](https://github.com/THM-Health/PILOS/pull/139))
+Authentication SAML 2.0 | ❌ | ❌ Implemented, tests pending ([#336](https://github.com/THM-Health/PILOS/pull/336))
+Authentication OpenID-Connect | ✅ | ❌ Implemented, tests pending ([#336](https://github.com/THM-Health/PILOS/pull/139336)
 Authentication manual user accounts | ✅ | ✅
 Self-registration by users | ✅ | ❌
 Creation of user accounts by administrator with password | ❌ |✅
 Creation of user accounts by administrator without password with invitation email | ❌ |✅
-Other authentication | ✅Twitter, Google, Office365, OpenID Connect | Currently not, but technically possible
-Auto role mapping| ✅ AD, LDAP| ✅ AD, LDAP, Shibboleth
+Auto role mapping| ✅ AD, LDAP| ✅ All auth. providers
 Distinction between auto added roles and manually added roles | ❌ | ✅
 Brute force protection | ✅ Google ReCaptcha | ✅ Rate Limiting (No Google ReCaptcha for privacy reasons)
-Reset password by yourself | ✅| ✅Configurable
+Reset password by yourself | ✅| ✅ Configurable
 **Users**
 Profile picture | ➖ Via URL to profile picture, currently deleted from source code due to security vulnerability | ✅ Integrated file storage with image cropping and compression
 Multilingualism | ✅ German, English and more | ✅ German and English
