@@ -15,15 +15,72 @@ Next adjust your .env file to the the new path, e.g. `DEFAULT_LOGO=/images/custo
 Note: If you have already startet the application (no fresh database), the logo and favicon path must be changed in the admin UI.
 
 ## Locales
-To customize the locales put a json file in the folder `resources/custom/lang` which makes the wanted adjustments, for example:
-`de.json`
+Custom locales are now php files in the `resources/custom/lang` folder.
+Each locale has its own subdirectory named after the locale code (e.g. en).
+Within the directory you can create files with the group name (part before the first dot in the translation string) as filename.
+For example, the string `auth.ldap.username_help` would be stored in the file `auth.php`.
+
+Within the file, the keys are organized in nested php arrays.
+Example for a custom german locale (`resources/custom/lang/de/auth.php`):
+```php
+<?php
+
+return [
+    'ldap' =>  [
+        'username_help' => 'Test'
+    ]
+];
+```
+
+To customize the date time format and the display name of a locale create a json file `metadata.json` in the locales directory.
 ```json
 {
-  "auth.ldap.username_help": "Test"
+    "name": "German",
+    "dateTimeFormat":  {
+        "dateShort": { 
+            "year": "numeric",
+            "month": "2-digit",
+            "day": "2-digit" 
+        },
+        "dateLong": {
+            "year": "numeric",
+            "month": "short",
+            "day": "2-digit"
+        },
+        "time": {
+            "hour": "2-digit",
+            "minute": "2-digit",
+            "hour12": false
+        },
+        "datetimeShort": {
+            "year": "numeric",
+            "month": "2-digit",
+            "day": "2-digit",
+            "hour": "2-digit",
+            "minute": "2-digit",
+            "hour12": false
+        },
+        "datetimeLong": {
+            "year": "numeric",
+            "month": "short",
+            "day": "2-digit",
+            "hour": "2-digit",
+            "minute": "2-digit",
+            "hour12": false
+        }
+      }
+
 }
 ```
 
-It is also possible to adjust the available locales that can be selected by the user by setting the environment variable `VITE_AVAILABLE_LOCALES` in your `.env` file. By default all locales for which a localization file exists can be selected.
+### New locales
+To add custom locales that are not part of the core, add them to the resources/custom/lang directory as well.
+You need to create all php files and metadata.json file.
+To enable the new locale, you need to add it to the `VITE_AVAILABLE_LOCALES` .env option and rebuild the frontend.
+
+### Locale caching
+For better performance, locales should be cached with `php artisan locales:cache` or, if you use sail: `sail artisan locales:cache`.
+If you use the Docker Contrainer, the locales are automatically cached in production when the container is started.
 
 ## Custom theme
 1. Copy the content of `resources/sass/theme/default` to `resources/sass/theme/custom`
