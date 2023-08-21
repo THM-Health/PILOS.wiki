@@ -19,7 +19,7 @@ Brute force protection | ✅ Google ReCaptcha | ✅ Rate Limiting (No Google ReC
 Reset password by yourself | ✅| ✅ Configurable
 **Users**
 Profile picture | ➖ Via URL to profile picture, currently deleted from source code due to security vulnerability | ✅ Integrated file storage with image cropping and compression
-Multilingualism | ✅ German, English and more | ✅ German and English
+Multilingualism | ✅ German, English and more | ✅ German, English, French
 Set language | ➖ Only for logged in users in profile settings | ✅ For all users always in menu bar
 User defined time zone |❌ | ✅
 User-defined room settings | | ✅ Disable echo test
