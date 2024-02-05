@@ -1,4 +1,4 @@
-# v2
+# v2/v3
 
 ## General info
 Currently it is possible to adjust the images and locales of the application. After adding the customized files the following command must be run
