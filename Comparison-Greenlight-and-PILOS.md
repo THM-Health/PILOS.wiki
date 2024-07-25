@@ -1,1 +1,1 @@
-## # Moved to the new docs: https://thm-health.github.io/PILOS/docs/administration/greenlight
+## Moved to the new docs: https://thm-health.github.io/PILOS/docs/administration/greenlight
